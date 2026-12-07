@@ -1,5 +1,7 @@
 # task-ledger
 
+> **Current status:** kept for reference; no new features are planned here. For the maintained checks on agent work, see [soplint](https://github.com/zaxardery8011-design/soplint).
+
 **Durable single-machine task core that prevents AI agent progress hallucination.**
 
 Receipts on disk. Facts-only progress. Deferred promises that do not evaporate. Long work that survives kill.
