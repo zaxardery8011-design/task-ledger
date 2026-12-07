@@ -1,5 +1,9 @@
 # task-ledger
 
+> **Current status:** kept for reference; no new features are planned here. For the maintained checks on agent work, see [soplint](https://github.com/zaxardery8011-design/soplint).
+>
+> **現在的定位：** 這個 repo 保留作參考，不再加新功能。要用持續維護的方式檢查 agent 做的事，請到 [soplint](https://github.com/zaxardery8011-design/soplint)。
+
 **Durable single-machine task core that prevents AI agent progress hallucination.**
 
 Receipts on disk. Facts-only progress. Deferred promises that do not evaporate. Long work that survives kill.
