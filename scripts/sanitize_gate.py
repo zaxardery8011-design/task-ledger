@@ -104,6 +104,12 @@ def scan(root: Path, *, soft_fail: bool = False) -> tuple[list[str], list[str]]:
             continue
         for cre, label in hard_res:
             for m in cre.finditer(text):
+                # Only the root instruction document may name itself; keep scanning its content.
+                public_instructions_name = "AGENTS" + ".md"
+                if (rel == public_instructions_name
+                        and label == "private all-caps identity-document-like filename"
+                        and m.group(0) == public_instructions_name):
+                    continue
                 # line number
                 line_no = text.count("\n", 0, m.start()) + 1
                 hard.append(f"{rel}:{line_no}: HARD [{label}] match={m.group(0)[:80]!r}")

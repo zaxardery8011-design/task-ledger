@@ -15,9 +15,11 @@ Receipts on disk. Facts-only progress. Deferred promises that do not evaporate. 
 
 ---
 
-## Quickstart (5 lines)
+## Quickstart
 
 ```bash
+git clone https://github.com/zaxardery8011-design/task-ledger.git
+cd task-ledger
 pip install -e .
 export TASK_LEDGER_ROOT=/tmp/demo-ledger   # Windows: $env:TASK_LEDGER_ROOT=...
 task-ledger order "Fix the flaky resume path and report paths"
@@ -51,6 +53,7 @@ No network. No API key. Scripted engine only.
 ## Offline selftest
 
 ```bash
+pip install -e '.[dev]'
 python -m pytest tests -q
 python scripts/sanitize_gate.py --root .
 # or:
